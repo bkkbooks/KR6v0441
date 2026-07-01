@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0441/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 八海含藏
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B32/B32n0179.xml
+    old_id: B32n0179
+hash: sha256:4a2f3e3d7594ebb33a0cf3c6a9f8fcfc7902873d48cd5b9aa35a14b23dfabac9
