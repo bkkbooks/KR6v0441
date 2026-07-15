@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0441/v1
 canonical_location: https://kanripo.org/bkk/KR6v0441/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 八海含藏
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0441_000.yaml, hash: 'sha256:4a2f3e3d7594ebb33a0cf3c6a9f8fcfc7902873d48cd5b9aa35a14b23dfabac9'}
-  - {seq: 1, filename: KR6v0441_001.yaml, hash: 'sha256:468166b5a10728e3038da745a401d0118a643b106434c877c3f26388da5909a8'}
+  - {seq: 1, filename: KR6v0441_001.yaml, hash: 'sha256:e1fef3f2f791b86dbec63705d756b6f21d64b1200f86e0009415f3a4ad4aa390'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0441_000.markers.yaml, hash: 'sha256:b769872707473541efb0c056936ef254ae7a5776ba8192184af995920e67eb40'}
-  - {seq: 1, role: markers, filename: assets/KR6v0441_001.markers.yaml, hash: 'sha256:dbdf111408f7546904fe38406f4ace2c17dbf3ac6a6c1516710ad098b9d91727'}
+  - {seq: 1, role: markers, filename: assets/KR6v0441_001.markers.yaml, hash: 'sha256:2591825d6d147a4d0a3a27851f3f39dbfc52ec14ba84afc16aff65a21f62e447'}
 table_of_contents:
 - ref:
     seq: 1
@@ -144,4 +144,7 @@ table_of_contents:
   label: 諸宗要文
   type: mulu
   level: 1
-hash: sha256:d16d6ee9efcc7d1c2578c9eeb856bca3e4e854aeebbba7821fd3e9ccdfb21e92
+hash: sha256:9c4f8dc92c2619948e6454a3436923ff9b0239d97b25c4c0e91b1e6769c150c4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
